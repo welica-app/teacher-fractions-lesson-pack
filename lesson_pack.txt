@@ -1,0 +1,89 @@
+TEACHER PAGE
+============
+
+Learning goal
+[One observable explanation goal]
+
+Lesson sequence
+[Time and direction for the model]
+[Time and direction for the guided try]
+[Time and direction for independent work]
+[Time and direction for the closing check]
+
+Model
+[Show the two labelled strips]
+[Pupil-facing reason for the equal shaded length]
+[What to show or point to next]
+
+  +-----------+-----------+
+  |###########|           |  1/2
+  +-----------+-----------+
+  +-----+-----+-----+-----+
+  |#####|#####|     |     |  2/4
+  +-----+-----+-----+-----+
+
+Guided try
+[Prompt for 1/3 and 2/6 and a reason]
+[Thinking time]
+[What to listen for]
+[Transition to pupil handout]
+
+  +-------+-------+-------+
+  |       |       |       |  Thirds
+  +-------+-------+-------+
+  +---+---+---+---+---+---+
+  |   |   |   |   |   |   |  Sixths
+  +---+---+---+---+---+---+
+
+PUPIL HANDOUT
+=============
+
+Independent work
+[Prompt using 2/3 and 4/6]
+[Reason using the strips]
+________________________________________________
+
+  +-------+-------+-------+
+  |       |       |       |  Thirds
+  +-------+-------+-------+
+  +---+---+---+---+---+---+
+  |   |   |   |   |   |   |  Sixths
+  +---+---+---+---+---+---+
+
+Closing check
+[Fresh prompt using 3/4 and 6/8]
+[Reason using the strips]
+________________________________________________
+
+  +-----+-----+-----+-----+
+  |     |     |     |     |  Quarters
+  +-----+-----+-----+-----+
+  +--+--+--+--+--+--+--+--+
+  |  |  |  |  |  |  |  |  |  Eighths
+  +--+--+--+--+--+--+--+--+
+
+Compare one half and one quarter
+[Pupil claim about the denominators]
+[Decision with the strip reason]
+________________________________________________
+
+  +-----------+-----------+
+  |           |           |  Halves
+  +-----------+-----------+
+  +-----+-----+-----+-----+
+  |     |     |     |     |  Quarters
+  +-----+-----+-----+-----+
+
+TEACHER ANSWERS
+===============
+
+Guided try
+[Correct answer and evidence to listen for]
+
+Independent work
+[Equal-pair answer and strip reason]
+[Likely wrong answer and teacher response]
+
+Closing check
+[Fresh equal-pair answer and strip reason]
+[Comparison answer, reason and teacher response]

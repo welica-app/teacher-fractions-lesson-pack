@@ -1,0 +1,45 @@
+REHEARSAL FORM
+
+Save your version. Read aloud, follow transitions and time each phase. Solve with your teacher cues covered. Wait out any remaining pupil work time and record overruns. Stop the timer. Use answer_reference.txt to check your strips and cues.
+
+CHECKS
+Score 1 for each full pass, otherwise 0.
+P1. Visible goal asks pupils to explain why fractions are equal.
+P2. Model explains same-sized wholes and equal parts within each.
+P3. Pupils compare 1/3 and 2/6 in the guided try and explain their decision.
+P4. Pupils can use the handout alone to compare fractions and spot plausible wrong reasoning.
+P5. Pupils explain a comparison and test a claim about larger denominators on their own. Teacher cues are sound and separate. Version 2 uses a new question.
+P6. Written directions and times start and end all four phases.
+
+RATINGS
+Target clarity: 0 missing or uncheckable, 1 topic only, 2 pupils give an observable explanation.
+Ease of teaching: 0 directions missing, 1 some guessing, 2 clear directions and timed transitions throughout.
+Answer cues: 0 wrong or missing, 1 right with thin reasons, 2 right with exact reasoning or a response to a common mistake.
+
+COPY FOR EACH VERSION (1,100 characters)
+Version:
+Slot (min):
+Check | 0/1 | Evidence
+P1 | |
+P2 | |
+P3 | |
+P4 | |
+P5 | |
+P6 | |
+Score: /6
+
+Rating | 0/1/2 | Evidence
+Target clarity | |
+Ease of teaching | |
+Answer cues | |
+
+Phase | Planned min | Measured min
+Model | |
+Guided try | |
+Independent work | |
+Closing check | |
+Total | |
+
+First: Section to improve and why:
+Final: Change and first result behind it:
+Final: Repeated check and what is clearer, or what would fail if the fault returned:

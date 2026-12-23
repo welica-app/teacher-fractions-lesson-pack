@@ -1,0 +1,34 @@
+ANSWER REFERENCE
+
+Solve the pupil tasks and write your teacher cues before using this reference. Keep your cues in the teacher answers section.
+
+CHECK YOUR STRIPS
+1. Check that both strips have the same length. Check that the parts in each strip are equal in size. Count them and compare the count with the bottom number.
+2. Check that shading starts at the left. Count the shaded parts and compare the count with the top number.
+3. Line up the left ends. If the shading ends at the same place, the fractions are equal. If one goes farther, that fraction is larger.
+
+If the result is hard to see, redraw the strips on squared paper. Choose a length in squares you can divide evenly by both bottom numbers.
+
+WORKED EXAMPLE
+The # signs show shaded parts. Use a fixed-width font.
+
+1/5   |#####|     |     |     |     |
+2/10  |##|##|  |  |  |  |  |  |  |  |
+
+Each fifth splits into two tenths. One shaded fifth covers the same length as two shaded tenths, so 1/5 = 2/10.
+
+LESSON MODEL
+1/2 = 2/4. Each half splits into two quarters. One half covers two quarters.
+
+WHAT TO ACCEPT
+Accept an explanation that uses same-sized wholes and equal parts within each strip. Pupils say where the shading ends and connect that length to the parts they counted. Accept any wording that shows the same reasoning.
+
+LARGER DENOMINATORS
+For same-sized wholes, more equal parts means each part is smaller. If a pupil looks only at the bottom number, ask them to compare one part on each strip. Then ask how many parts each fraction counts. Check that your teacher cue uses both the size and the number of those parts.
+
+SOURCES
+OpenStax, Visualize Fractions
+https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions
+
+Illustrative Mathematics, Explaining Fraction Equivalence with Pictures
+https://tasks.illustrativemathematics.org/content-standards/NF/4/A/1/tasks/743
